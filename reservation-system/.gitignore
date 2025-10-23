@@ -31,3 +31,39 @@ build/
 
 ### VS Code ###
 .vscode/
+# Arquivos compilados
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+.classpath
+.project
+.settings/
+bin/
+*.tmp
+*.temp
+
+# Logs
+*.log
+logs/
+
+# Banco de dados (não versionar dados)
+*.db
+*.sqlite
+
+# Ambiente
+.env
+*.properties
+
+# Node (para quando criar o frontend)
+node_modules/
+dist/
+npm-debug.log*
